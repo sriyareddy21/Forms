@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration From</title>
+    <link rel="icon" href="/book logo">
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.cdnfonts.com/css/google-sans" rel="stylesheet">
+  </head>
+  <body>
+    <h1>Course Registration From</h1>
+    <fieldset>
+    <legend>Personal Details</legend>
+      <table>
+        <tr>
+          <td><label for="firstName">First Name</label></td>
+          <td><input type="text" id="firstName" name="firstName" placeholder="Ex:Harshit" required>
+          <p>Enter your First Name</p></td>
+        </tr>
+        <tr>
+          <td><label for="surname">Surname</label></td>
+          <td><input type="text" id="surname" name="surname" placeholder="Ex:T" Optional></td>
+        </tr>
+  
+        <tr>
+          <td><label for="mobile">Mobile Number</label></td>
+          <td>
+            <input type="tel" id="mobile" name="tel" required
+                   pattern="^\+?[0-9\s\-]{7,20}$"
+                   placeholder="+91 98765 43210"><p>Enter Mobile Number</p></td>
+        </tr>
+        
+        <tr>
+  <td><label for="email">Email</label></td>
+  <td>
+    <input type="email" id="email" name="email" placeholder="Ex:Harshit@gmail.com" required>
+    <p>Enter Email I'd</p>
+    <img class="valid" src="/accept.png" alt="valid"/>
+    <img class="invalid" src="/decline.png" alt="invalid"/>
+  </td>
+</tr>
+
+       
+        <tr>
+          <td><label for="password">Password</label></td>
+          <td>
+            <input type="password" id="password" name="password" required minlength="8" placeholder="min 8 characters">
+          <p>Enter Password</p></td>
+        </tr>
+        
+        <tr>
+          <td><label for="confirmPassword">Confirm Password</label></td>
+          <td>
+            <input type="Password" id="confirmPassword" name="confirmPassword" required minlength="8" placeholder="min 8 characters">
+            <p>Re-Enter Password</p></td>
+        </tr>
+       
+        <tr>
+          <td><label for="dob">DOB</label></td>
+          <td><input type="date" id="dob" name="dob" required><p>Enter Date of Birth</p></td>
+        </tr>
+        
+        <tr>
+          <td><label for="age">Age</label></td>
+          <td><input type="number" id="age" name="age" min="18" max="100" required><p>Enter Age</p></td>
+        </tr>
+       
+        <tr>
+          <td><label>Gender</label></td>
+          <td>
+            <input type="radio" id="gender_male" name="gender" value="Male">
+            <label for="gender_male">Male</label>
+
+            <input type="radio" id="gender_female" name="gender" value="Female">
+            <label for="gender_female">Female</label>
+
+            <input type="radio" id="gender_others" name="gender" value="Others">
+            <label for="gender_others">Others</label>
+          </td>
+        </tr>
+       <tr><td>&nbsp;</td></tr>
+        <tr>
+          <td><label for="country">Select Country</label></td>
+          <td>
+            <select id="country" name="country" >
+              <option value="">--Select Country--</option>
+              <option value="INDIA">INDIA</option>
+              <option value="USA">USA</option>
+              <option value="China">China</option>
+            </select>
+          </td>
+        </tr>
+        <tr><td>&nbsp;</td></tr>
+        <tr>
+          <td><label for="picture">Upload Picture</label></td>
+          <td><input type="file" id="picture" name="picture" accept="image/*"></td>
+        </tr>
+        <tr><td>&nbsp;</td></tr>
+        <tr> <td>
+            <input type="reset" value="Reset">
+          </td></tr>
+
+      </table>
+    </fieldset>
+    <tr><td>&nbsp;</td></tr>
+    <fieldset>
+      <legend>Course Details</legend>
+      <table>
+
+        <tr>
+          <td><label for="course">Select Course</label></td>
+          <td>
+            <select id="course" name="course" required>
+              <option value="">--Select Course--</option>
+              <option value="Java Full Stack">Java Full Stack</option>
+              <option value="DSA">DSA</option>
+              <option value="AI">AI</option>
+              <option value="Data Science">Data Science</option>
+            </select>
+          </td>
+        </tr>
+        <tr><td>&nbsp;</td></tr>
+        <tr>
+          <td><label>Delivery Mode</label></td>
+          <td>
+            <input type="radio" id="delivery_online" name="delivery_mode" value="Online" required>
+            <label for="delivery_online">Online</label>
+
+            <input type="radio" id="delivery_offline" name="delivery_mode" value="Offline">
+            <label for="delivery_offline">Offline</label>
+          </td>
+        </tr>
+        <tr><td>&nbsp;</td></tr>
+        <tr>
+          <td><label for="institute">Institute Name</label></td>
+          <td>
+            <input type="text" id="institute" name="institute" value="TAP ACADEMY" readonly>
+          </td>
+        </tr>
+        <tr><td>&nbsp;</td></tr>
+       <tr>
+          <td><label for="coding_level">Choose your present Coding knowledge level:</label></td>
+          <td>
+            <input type="range" id="coding_level" name="coding_level" min="1" max="5" value="3">
+            <div>1 (Beginner) — 5 (Advanced)</div>
+          </td>
+        </tr>
+        
+        <tr>
+          <td><label for="comments">Comments:</label></td>
+         </tr>
+        <tr>
+        <td><textarea id="comments" name="comments" rows="5" cols="40"></textarea></td>
+        </tr>
+       <tr><td>&nbsp;</td></tr>
+        <tr>
+          <td>
+            <input type="submit" value="Submit">
+          </td>
+        </tr>
+
+      </table>
+    </fieldset>
+
+  </form>
+</body>
+</html>
